@@ -2,7 +2,7 @@
 
 I'm a builder focused on AI, fintech, and product systems.
 
-Currently building finance-focused products, including **Floosy** and **GoushFi**, while learning how to turn ideas into working software, document systems clearly, and ship real product features.
+Currently building **GoushFi**, a finance-focused product where I am learning how to turn ideas into working software, document systems clearly, and ship real product features.
 
 ## What I'm focused on
 
@@ -11,15 +11,11 @@ Currently building finance-focused products, including **Floosy** and **GoushFi*
 - Improving my product and engineering skills
 - Creating systems that solve real problems
 
-## Current projects
-
-### Floosy
-
-A bilingual personal finance beta built with Streamlit. It includes finance tracking, projects, invoices, savings, tax readiness, optional Supabase cloud sync, and service-level tests.
+## Current project
 
 ### GoushFi
 
-A finance-focused product project for helping people understand and manage their money with a clearer workflow.
+A bilingual personal finance beta built with Streamlit. It includes finance tracking, projects, invoices, savings, tax readiness, optional Supabase cloud sync, and service-level tests.
 
 Status: In progress.
 
